@@ -10,6 +10,10 @@ const navList = [
     path: "/",
   },
   {
+    name: "Pricing",
+    path: "/pricing",
+  },
+  {
     name: "Blog",
     path: "/blog",
   },

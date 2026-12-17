@@ -1,3 +1,4 @@
+import BackButton from "@/components/BackButton";
 import Search from "./search";
 
 export default async function page({
@@ -9,6 +10,7 @@ export default async function page({
   console.log("🚀 ~ page ~ slug:", slug);
   return (
     <>
+      <BackButton />
       <div>You Are Viewing {slug.join("/")} Blog Post</div>
       <Search />
     </>
